@@ -47,7 +47,13 @@ PHPUnit runs the plugin inside a real WordPress. The plugin needs `build/`, so b
 % npm test
 ```
 
-Without wp-env, set `WP_TESTS_DIR` to the WordPress test library and run `vendor/bin/phpunit`.
+Without wp-env, point `WP_TESTS_DIR` at the WordPress test library:
+
+```bash
+% npm run build
+% composer install
+% WP_TESTS_DIR=/path/to/wordpress-tests-lib vendor/bin/phpunit
+```
 
 ## Release
 
