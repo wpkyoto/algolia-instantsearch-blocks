@@ -37,6 +37,24 @@ We can control a local WordPress by these command.
 % npm run wp:cli help
 ```
 
+## Tests
+
+PHPUnit runs the plugin inside a real WordPress. The plugin needs `build/`, so build first.
+
+```bash
+% npm run build
+% npm run test:setup   # first time: starts wp-env and runs composer install
+% npm test
+```
+
+Without wp-env, point `WP_TESTS_DIR` at the WordPress test library:
+
+```bash
+% npm run build
+% composer install
+% WP_TESTS_DIR=/path/to/wordpress-tests-lib vendor/bin/phpunit
+```
+
 ## Release
 
 ```bash

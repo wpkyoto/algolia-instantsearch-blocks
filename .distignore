@@ -2,6 +2,12 @@
 /.git
 /.github
 /node_modules
+/tests
+/vendor
+/composer.json
+/composer.lock
+/phpunit.xml.dist
+/.phpunit.result.cache
 
 .distignore
 .gitignore

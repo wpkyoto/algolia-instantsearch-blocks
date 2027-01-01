@@ -28,3 +28,6 @@ node_modules/
 build/
 *.zip
 .wp-env.json
+vendor/
+composer.lock
+.phpunit.result.cache
