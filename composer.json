@@ -1,0 +1,16 @@
+{
+	"name": "wpkyoto/algolia-instantsearch-blocks",
+	"description": "Block editor blocks that add Algolia InstantSearch and related items to WordPress.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=7.4"
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^9.6",
+		"yoast/phpunit-polyfills": "^4.0"
+	},
+	"scripts": {
+		"test": "phpunit"
+	}
+}

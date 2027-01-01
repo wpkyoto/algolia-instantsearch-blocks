@@ -20,6 +20,8 @@
 		"wp:stop": "wp-env stop",
 		"wp:destroy": "wp-env destroy",
 		"wp:cli": "wp-env run cli",
+		"test:setup": "wp-env start && wp-env run tests-cli --env-cwd=wp-content/plugins/algolia-instantsearch-blocks composer install --no-interaction",
+		"test": "wp-env run tests-cli --env-cwd=wp-content/plugins/algolia-instantsearch-blocks vendor/bin/phpunit",
 		"packages-update": "wp-scripts packages-update"
 	},
 	"devDependencies": {
